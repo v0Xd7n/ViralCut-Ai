@@ -1,0 +1,43 @@
+{
+  "name": "viralcut-ai-desktop",
+  "version": "1.0.0",
+  "description": "ViralCut AI — AI-Powered Desktop Video Clipping & Editing Studio",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev:vite": "vite --port 5173",
+    "build:electron": "tsc -p tsconfig.electron.json",
+    "build:web": "tsc --noEmit && vite build",
+    "build": "npm run build:electron && npm run build:web",
+    "start": "npm run build:electron && electron .",
+    "package:win": "npm run build && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "lucide-react": "^0.460.0",
+    "zustand": "^5.0.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  },
+  "build": {
+    "appId": "com.viralcut.ai.studio",
+    "productName": "ViralCut AI",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*"
+    ]
+  }
+}

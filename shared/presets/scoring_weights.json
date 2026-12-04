@@ -1,0 +1,37 @@
+{
+  "default_weights": {
+    "hook_strength": 15,
+    "emotional_intensity": 15,
+    "entertainment_value": 15,
+    "context_completeness": 15,
+    "shareability_potential": 10,
+    "uniqueness": 10,
+    "storytelling_quality": 10,
+    "audio_visual_quality": 5,
+    "ending_quality": 5
+  },
+  "mode_adjustments": {
+    "streamer": {
+      "hook_strength": 16,
+      "emotional_intensity": 18,
+      "entertainment_value": 22,
+      "context_completeness": 10,
+      "shareability_potential": 12,
+      "uniqueness": 9,
+      "storytelling_quality": 5,
+      "audio_visual_quality": 4,
+      "ending_quality": 4
+    },
+    "podcast": {
+      "hook_strength": 16,
+      "emotional_intensity": 12,
+      "entertainment_value": 9,
+      "context_completeness": 21,
+      "shareability_potential": 11,
+      "uniqueness": 9,
+      "storytelling_quality": 14,
+      "audio_visual_quality": 4,
+      "ending_quality": 4
+    }
+  }
+}

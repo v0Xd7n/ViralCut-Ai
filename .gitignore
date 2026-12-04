@@ -1,0 +1,37 @@
+# Environments & Secrets
+.env
+*.local
+*.key
+storage/secrets.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / Electron
+node_modules/
+desktop/dist/
+desktop/dist-electron/
+desktop/release/
+*.tsbuildinfo
+
+# Runtime storage & media
+storage/projects/*
+storage/thumbnails/*
+storage/transcripts/*
+storage/clips/*
+storage/cache/*
+storage/exports/*
+storage/*.db
+storage/*.db-journal
+storage/*.db-wal
+!storage/**/.gitkeep
+
+# Logs
+*.log
+logs/
